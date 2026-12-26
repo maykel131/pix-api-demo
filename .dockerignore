@@ -1,0 +1,7 @@
+.git
+.github
+.env
+vendor
+.phpunit.cache
+database/*.sqlite*
+storage/logs/*.log
