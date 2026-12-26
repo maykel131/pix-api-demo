@@ -4,6 +4,8 @@ API pequena em **Laravel** que simula cobranças Pix: cria a cobrança, recebe o
 
 O foco é um problema comum em integrações de pagamento: **o banco pode enviar o mesmo aviso mais de uma vez, e o pagamento só pode contar uma vez.**
 
+**[Testar no navegador](https://maykel131.github.io/pix-checkout-demo/)**: a demonstração usa dados simulados com as mesmas regras desta API. A tela, em React, está no [pix-checkout-demo](https://github.com/maykel131/pix-checkout-demo) e também se conecta a esta API no seu computador.
+
 > Projeto de demonstração. Não se conecta a nenhum banco e não movimenta dinheiro.
 
 ## Como rodar
